@@ -212,3 +212,35 @@ next implementation slice.
       the counter sheets' UB/DD/Zeppelin sections, all currently unused.
 - [ ] Any actual UI (Blazor/C# per the original plan) — this repository
       is the F# core library only.
+
+## License
+
+This project is licensed under the **Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0)**. See the [LICENSE](LICENSE) file for the full text.
+
+**BismarckGame is, and must remain, free.** You may download, run,
+study, modify, and share this software for personal, educational, and
+non-commercial hobbyist use, provided you give appropriate credit and
+distribute your contributions under the same license.
+
+You may **not**:
+
+- Sell this software (in source or compiled form, standalone or
+  bundled).
+- Use it, in whole or in part, as the basis of, or a component of, any
+  commercial video game, digital adaptation, or other product offered
+  for sale, license fee, subscription, in-app purchase, paid download,
+  or any other form of monetary consideration.
+- Use it in a commercial service (paid hosted play, paid tournaments,
+  ad-supported services whose primary purpose is monetizing this
+  software, etc.).
+
+Any commercial use requires prior written permission from the copyright
+holders.
+
+*Bismarck* (Avalon Hill, 1978/79) is the property of its original
+publishers and rights holders; this project is a fan-made,
+non-commercial implementation of the Basic Game rules for educational
+and hobbyist purposes only, and claims no rights over the original
+game.
