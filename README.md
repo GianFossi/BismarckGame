@@ -215,14 +215,14 @@ next implementation slice.
 
 ## License
 
-This project is licensed under the **Creative Commons
-Attribution-NonCommercial-ShareAlike 4.0 International License
-(CC BY-NC-SA 4.0)**. See the [LICENSE](LICENSE) file for the full text.
+This project is licensed under the **PolyForm Noncommercial License
+1.0.0**. See the [LICENSE](LICENSE) file for the full text, or
+<https://polyformproject.org/licenses/noncommercial/1.0.0/>.
 
 **BismarckGame is, and must remain, free.** You may download, run,
 study, modify, and share this software for personal, educational, and
-non-commercial hobbyist use, provided you give appropriate credit and
-distribute your contributions under the same license.
+non-commercial hobbyist use, as permitted by the PolyForm Noncommercial
+License 1.0.0.
 
 You may **not**:
 
