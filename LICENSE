@@ -1,0 +1,118 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 GianFossi and BismarckGame contributors
+
+================================================================================
+IMPORTANT NOTICE FROM THE AUTHORS
+================================================================================
+
+This software is a fan-made, non-commercial F# implementation of the
+Basic Game rules of *Bismarck* (Avalon Hill, 1978/79), transcribed from
+photographs of the physical components for educational, historical, and
+hobbyist purposes. All trademarks and copyrights on the original board
+game belong to their respective owners.
+
+This project is, and must remain, FREE.
+
+You are expressly PROHIBITED from:
+
+  1. Selling this software, in whole or in part, in source or compiled
+     form, whether standalone or bundled with other products.
+  2. Using this software, in whole or in part, as the basis of, or a
+     component of, any commercial video game, digital adaptation, or
+     other product that is offered for sale, license fee, subscription
+     fee, in-app purchase, paid download, or any other form of monetary
+     or equivalent consideration.
+  3. Using this software, in whole or in part, in any commercial service
+     (including but not limited to "software as a service", paid hosted
+     play, paid tournaments, or advertising-supported services whose
+     primary purpose is to monetize this software).
+  4. Removing or obscuring this notice or the license terms below in any
+     redistribution.
+
+You ARE permitted to:
+
+  - Download, run, study, and modify this software for personal,
+    educational, academic, and non-commercial hobbyist use.
+  - Share the software and your modifications, provided that you give
+    appropriate credit to the original authors, link to this license,
+    indicate if changes were made, and distribute your contributions
+    under the same license (ShareAlike).
+  - Use this software in non-commercial academic research, teaching,
+    and non-commercial game-design study.
+
+If you wish to use this software in a way not permitted above, you must
+obtain prior written permission from the copyright holders. In the
+absence of such permission, any commercial use is a violation of this
+license and of the copyright of the authors.
+
+================================================================================
+LICENSE TERMS: CC BY-NC-SA 4.0
+================================================================================
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License.
+
+You are free to:
+
+  * Share  -- copy and redistribute the material in any medium or format.
+  * Adapt  -- remix, transform, and build upon the material.
+
+The licensor cannot revoke these freedoms as long as you follow the
+license terms.
+
+Under the following terms:
+
+  * Attribution   -- You must give appropriate credit, provide a link to
+                     the license, and indicate if changes were made. You
+                     may do so in any reasonable manner, but not in any
+                     way that suggests the licensor endorses you or your
+                     use.
+
+  * NonCommercial -- You may not use the material for commercial
+                     purposes. "Commercial purposes" means primarily
+                     intended for or directed toward commercial
+                     advantage or monetary compensation, including
+                     (without limitation) selling the software,
+                     bundling it into a paid product, or offering it as
+                     a paid service.
+
+  * ShareAlike    -- If you remix, transform, or build upon the
+                     material, you must distribute your contributions
+                     under the same license as the original.
+
+  * No additional restrictions -- You may not apply legal terms or
+                     technological measures that legally restrict others
+                     from doing anything the license permits.
+
+Notices:
+
+  * You do not have to comply with the license for elements of the
+    material in the public domain or where your use is permitted by an
+    applicable exception or limitation.
+
+  * No warranties are given. The license may not give you all of the
+    permissions necessary for your intended use. For example, other
+    rights such as publicity, privacy, or moral rights may limit how
+    you use the material.
+
+The full legal text of the CC BY-NC-SA 4.0 license is available at:
+
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+A human-readable summary is available at:
+
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+================================================================================
+DISCLAIMER OF WARRANTY
+================================================================================
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
